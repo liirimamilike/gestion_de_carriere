@@ -1,0 +1,51 @@
+a="cbs"
+b<-"GI3"
+"AD2"->c
+a
+b
+c
+v<- c(1,2,5)
+v[1,2,3]
+v[2]
+v[1]
+v[3]
+v[c(1,3)]
+v[c(1,2,3)]
+min(v)
+max(v)
+mean(v)
+length(v)
+etudiants<-c("Allaramadji","Tchoubou","Chinzouné","Jaurès","Tao","Remadji")
+etudiants[1+2]
+etudiants[2]
+tolower(etudiants)
+toupper(etudiants)
+cos(v)
+etudiants = c(etudiants, "Bekoutou")
+personne<-list("Stéphane",16,"Etudiant",1.70)
+personne[1]
+personne[2]
+
+etu = data.frame(
+  Nom=c("FRANKLIN","JAURES","ARNAUD","HAOUA","REGINA"), 
+  Taille = c(1.7, 1.7, 1.6, 1.8,1.4), 
+  CouleurYeux=c("noir", "marron", "rose", "rouge", "blonde")) 
+etu
+etu[1,]
+etu[,1]
+etu[c(1,2)]
+etu[c(1,2),]
+etu[etu$Taille>1.6,]
+
+gi3_2026 = data.frame(
+  Nom=c("FRANKLIN","JAURES","ARNAUD","HAOUA","REGINA"), 
+  Taille = c(1.7, 1.7, 1.6, 1.8,1.4), 
+  CouleurYeux=c("noir", "marron", "rose", "rouge", "blonde")) 
+gi3_2026
+gi3_2026[gi3_2026$Taille<=1.6,]
+Age <-c (23,21,24,25,22)
+gi3_2026=cbind(gi3_2026,Age)
+gi3_2026
+nelt<- c("Aché", 1.4, "noir",24)
+gi3_2026=rbind(ngi3, netudiant)
+gi3_2026
